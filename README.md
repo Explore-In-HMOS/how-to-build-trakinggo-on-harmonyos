@@ -1,6 +1,5 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
 
-
 # How to Build TrackingGo on HarmonyOS
 
 This codelab demonstrates how to create a HarmonyOS wearable application using **MapKit, LocationKit, and BackgroundTaskKit**.  
@@ -91,5 +90,5 @@ entry/src/main/ets/
 - Distance calculation accuracy depends on device GPS quality and update frequency.
 - Ensure MapKit, LocationKit, and BackgroundTaskKit are properly configured in DevEco Studio.
 
-# License
+# License (MIT)
 TrackingGo is distributed under the terms of the MIT License. See the [LICENSE](/LICENSE) for more information.

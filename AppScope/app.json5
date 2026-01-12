@@ -1,6 +1,6 @@
 {
   "app": {
-	"bundleName": "com.hmosdemos.geopulse",
+	"bundleName": "com.hmosdemos.wearable.how_to_build_traking_go",
 	"vendor": "hmosdemos",
 	"versionCode": 1000000,
 	"versionName": "1.0.0",

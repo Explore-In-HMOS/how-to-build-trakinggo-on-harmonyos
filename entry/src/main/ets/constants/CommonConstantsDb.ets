@@ -13,7 +13,7 @@ export default class CommonConstantsDb {
   };
 
 
-  static readonly Favorite_Table: TableDefinition = {
+  static readonly FAVORITE_TABLE: TableDefinition = {
     tableName: 'favoriteTable',
     sqlCreate: `CREATE TABLE IF NOT EXISTS favoriteTable (
       id TEXT PRIMARY KEY,
